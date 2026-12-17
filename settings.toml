@@ -3,7 +3,7 @@
 # Discord IDs can be positive integers or quoted numbers; "" means unset.
 
 # Class timetable monitoring
-SCHEDULE_ENABLED = true
+SCHEDULE_ENABLED = false
 SCHEDULE_API_URL = "https://www.iee.ihu.gr/wp-json/wp/v2/pages/101"
 ALERT_CHANNEL_ID = 1558451409186455634
 ALERT_ROLE_ID = 1558512764295712848
@@ -24,7 +24,7 @@ EXAMS_PAGE_URL = "https://www.iee.ihu.gr/exams-program/"
 # EXAMS_ALERT_ROLE_ID = ""
 # EXAMS_ALERT_USER_ID = ""
 EXAMS_CHECK_TIMEZONE = "Europe/Athens"
-EXAMS_ACTIVE_WEEKDAYS = [0, 1, 2, 3, 4]
+EXAMS_ACTIVE_WEEKDAYS = [0, 1, 2, 3, 4,5,6]
 EXAMS_MORNING_START = "08:00"
 EXAMS_EVENING_START = "14:00"
 EXAMS_NIGHT_START = "18:00"
