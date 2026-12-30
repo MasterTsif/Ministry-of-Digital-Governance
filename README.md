@@ -1,6 +1,6 @@
 # Ministry of Digital Governance
 
-Discord bot for class timetable updates, exam periods, room changes and GIF blocking.
+Vibe coded discord bot for class timetable updates, exam periods, room changes and GIF blocking.
 
 ## Setup and run
 
